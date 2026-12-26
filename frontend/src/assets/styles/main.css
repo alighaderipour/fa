@@ -1,0 +1,26 @@
+@import "./variables.css";
+
+:root {
+  --text: #111827;
+  --muted: #4b5563;
+  --surface: #f9fafb;
+  --border: #e5e7eb;
+  --ok-text: #166534;
+  --ok-bg: #dcfce7;
+  --warn-text: #92400e;
+  --warn-bg: #fef3c7;
+}
+
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: #ffffff;
+  height: 100%;
+}
+
+a {
+  color: var(--text);
+  text-decoration: none;
+}

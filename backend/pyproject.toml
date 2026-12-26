@@ -1,0 +1,10 @@
+[project]
+name = "fafashirini-backend"
+version = "1.0.0"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+django_find_project = false
+DJANGO_SETTINGS_MODULE = "config.settings.development"
+testpaths = ["tests"]
+addopts = "-v --ds=config.settings.development"
